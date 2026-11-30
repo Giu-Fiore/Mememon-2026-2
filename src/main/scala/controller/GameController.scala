@@ -25,6 +25,8 @@ class GameController extends Observer{
   override def update(): Unit = {
 
   }
+  /** stores game result */
+  private var gameOverResult: Option[String]=None
 } 
 
 
