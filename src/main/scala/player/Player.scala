@@ -22,7 +22,10 @@ class Player(val name: String) {
       units+= unit
     }
   }
-  /** a player would be defeated if all of his character units have 0 hp or less
-   * depending on how much damaged they've received*/
-  def isDefeated: Boolean = units.forall(unit => unit.hp <= 0)
+  /** checks if a player is defeated or not by checking if all of their units
+   * have HP equal to zero or below that
+   *
+   * @return true if the player is defeated
+   * */
+  def isDefeated: Boolean = units.nonEmpty && units.forall(unit => unit.hp <= 0)
 }
