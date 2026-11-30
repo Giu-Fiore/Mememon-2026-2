@@ -50,7 +50,13 @@ trait GameUnit extends Subject {
   }
 
   /** case when a unit receives damage and notifies observers */
+  /**
+   *
+   * @param damage amount of damage received
+   */
   def receiveDamage(damage: Double): Unit = {
+    /** damage has to be either zero or a positive amount */
+    require(damage >= 0.0, "Damage has to be bigger or equal to zero")
     /** confirms that unit was alive */
     val alive = hp > 0.0
     /** current hp of the unit is affected */
