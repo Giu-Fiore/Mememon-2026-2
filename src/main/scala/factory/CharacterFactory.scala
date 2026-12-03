@@ -15,28 +15,28 @@ trait CharacterFactory {
 }
 
 /** define a factory to create a knight */
-class KnightFactory extends CharacterFactory {
-  override def makeCharacter(): Character = new Knight()
+class KnightFactory(name: String, maxHp: Double, hp: Double, defense: Double, weight: Double) extends CharacterFactory {
+  override def makeCharacter(): Character = new Knight(name, maxHp, hp, defense, weight)
 }
 
 /** define a factory to create an archer */
-class ArcherFactory extends CharacterFactory {
-  override def makeCharacter(): Character = new Archer()
+class ArcherFactory(name: String, maxHp: Double, hp: Double, defense: Double, weight: Double) extends CharacterFactory {
+  override def makeCharacter(): Character = new Archer(name, maxHp, hp, defense, weight)
 }
 
 /** define a factory to create thief */
-class ThiefFactory extends CharacterFactory {
-  override def makeCharacter(): Character = new Thief()
+class ThiefFactory(name: String, maxHp: Double, hp: Double, defense: Double, weight: Double) extends CharacterFactory {
+  override def makeCharacter(): Character = new Thief(name, maxHp, hp, defense, weight)
 }
 
 /** define a factory to create Black Mage*/
-class BlackMageFactory extends CharacterFactory {
-  override def makeCharacter(): Character = new BlackMage()
+class BlackMageFactory(name: String, maxHp: Double, hp: Double, defense: Double, weight: Double, maxMana: Double, mana: Double) extends CharacterFactory {
+  override def makeCharacter(): Character = new BlackMage(name, maxHp, hp, defense, weight, maxMana, mana)
 }
 
 /** define a factory to create White Mage*/
-class WhiteMageFactory extends CharacterFactory {
-  override def makeCharacter(): Character = new WhiteMage()
+class WhiteMageFactory(name: String, maxHp: Double, hp: Double, defense: Double, weight: Double, maxMana: Double, mana: Double)  extends CharacterFactory {
+  override def makeCharacter(): Character = new WhiteMage(name, maxHp, hp, defense, weight, maxMana, mana)
 }
 
 
